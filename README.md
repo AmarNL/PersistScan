@@ -1,5 +1,7 @@
 # PersistScan
 
+> **Guide & Preview:** [amarnl.github.io/guides/persistscan.html](https://amarnl.github.io/guides/persistscan.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (Pure Python 3.12 stdlib, zero external dependencies)
 
 Cross-platform defensive startup & persistence auditor for **Windows, macOS, and Linux**. Audits autorun locations, outputs text or JSON snapshots, diffs against baselines, and flags suspicious command patterns using built-in or custom YARA-lite/keyword rules.
